@@ -1,0 +1,7 @@
+Staff Management (staff_management)
+Task Management (task_management)
+Role Management (role_management)
+Permission Management (permission_management)
+Task Status Management (task_status_management)
+View Dashboard (view_dashboard)
+Project Management (project_management)

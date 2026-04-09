@@ -1,0 +1,119 @@
+{
+  "USERS": [
+    {
+      "email": "admin@taskmanager.com",
+      "name": "Super Admin",
+      "role": "Super Admin",
+      "id": "699f43f8fd34d6d256ed92d0"
+    },
+    {
+      "email": "gadanipranav@gmail.com",
+      "name": "Super Admin",
+      "role": "Super Admin",
+      "id": "69a03524a7e7fbfcafe9f87c"
+    },
+    {
+      "email": "jay@yopmail.com",
+      "name": "jay kakdiya ",
+      "role": "staff",
+      "id": "69a53b88c62a69ed8fcacccd"
+    },
+    {
+      "email": "sahil@yopmail.com",
+      "name": "sahil dave",
+      "role": "Manager",
+      "id": "69a53bb9c62a69ed8fcacd06"
+    },
+    {
+      "email": "raj@yopmail.com",
+      "name": "raj ",
+      "role": "staff",
+      "id": "69a53bf1c62a69ed8fcacd3f"
+    },
+    {
+      "email": "priyanshi@yopmail.com",
+      "name": "priyanshi",
+      "role": "staff",
+      "id": "69a53c1fc62a69ed8fcacd78"
+    },
+    {
+      "email": "dharmik@yopmail.com",
+      "name": "dharmik",
+      "role": "staff",
+      "id": "69a53c44c62a69ed8fcacdb1"
+    },
+    {
+      "email": "rahul@yopmail.com",
+      "name": "rahul",
+      "role": "Manager",
+      "id": "69a53c64c62a69ed8fcacdea"
+    },
+    {
+      "email": "jaydip@yopmail.com",
+      "name": "jaydip",
+      "role": "Manager",
+      "id": "69a53c8fc62a69ed8fcace23"
+    },
+    {
+      "email": "mulik@yopmail.com",
+      "name": "mulik",
+      "role": "staff",
+      "id": "69a53cacc62a69ed8fcace5c"
+    },
+    {
+      "email": "jasmin@yopmail.com",
+      "name": "jasmin",
+      "role": "staff",
+      "id": "69a6a0b30208bc69cbf69800"
+    },
+    {
+      "email": "pranavgadani03@gmail.com",
+      "name": "pranavga",
+      "role": "staff",
+      "id": "69a6a67c29403317d5baa151"
+    },
+    {
+      "email": "lalo@yopmail.com",
+      "name": "lalo",
+      "role": "staff",
+      "id": "69aaa03498a6ba2e2f45e982"
+    },
+    {
+      "email": "kl@yopmail.com",
+      "name": "kl",
+      "role": "staff",
+      "id": "69aab0ef6a5087314fc54cfa"
+    },
+    {
+      "email": "op@yopmail.com",
+      "name": "op",
+      "role": "staff",
+      "id": "69aab6f652b4fe62192b40bd"
+    }
+  ],
+  "PROJECTS": [
+    {
+      "name": "mern project ",
+      "assignedTo": [
+        "69a53bb9c62a69ed8fcacd06",
+        "69a53c44c62a69ed8fcacdb1",
+        "69a53cacc62a69ed8fcace5c"
+      ]
+    },
+    {
+      "name": "react project ",
+      "assignedTo": [
+        "69a53c8fc62a69ed8fcace23",
+        "69a53bf1c62a69ed8fcacd3f",
+        "69a53cacc62a69ed8fcace5c"
+      ]
+    },
+    {
+      "name": "our",
+      "assignedTo": [
+        "69a6a0b30208bc69cbf69800",
+        "69a6a67c29403317d5baa151"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "699ef071de3e66efa2086b5e",
+    "name": "Staff Management",
+    "value": "staff_management",
+    "__v": 0
+  },
+  {
+    "_id": "699ef071de3e66efa2086b5f",
+    "name": "Task Management",
+    "value": "task_management",
+    "__v": 0
+  },
+  {
+    "_id": "699ef071de3e66efa2086b60",
+    "name": "Role Management",
+    "value": "role_management",
+    "__v": 0
+  },
+  {
+    "_id": "699ef071de3e66efa2086b61",
+    "name": "Permission Management",
+    "value": "permission_management",
+    "__v": 0
+  },
+  {
+    "_id": "699ef071de3e66efa2086b62",
+    "name": "Task Status Management",
+    "value": "task_status_management",
+    "__v": 0
+  },
+  {
+    "_id": "699ef071de3e66efa2086b63",
+    "name": "View Dashboard",
+    "value": "view_dashboard",
+    "__v": 0
+  },
+  {
+    "_id": "69a138345e0952347ebf1cdd",
+    "name": "Project Management",
+    "value": "project_management",
+    "__v": 0
+  }
+]
